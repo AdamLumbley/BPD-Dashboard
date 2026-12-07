@@ -25,7 +25,7 @@ A two-page Power BI report exploring police calls for service from City of Boise
 ## How It Was Built
 
 - Source: CSV download from City of Boise open data
-- Power Query: column cleanup and UTC to Mountain time conversion
+- Power Query (ETL): dropped mostly-null duration columns and unneeded ID columns, set data types, and converted UTC to Mountain time
 - Model: one calls table related to a custom date table
 - DAX: a call count measure and a dynamic title banner
 - Tool: Power BI Desktop
