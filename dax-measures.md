@@ -2,6 +2,8 @@
 
 I wrote Total Calls and Total Calls PY. Claude wrote the title banner, the YoY label, and the YoY % guardrails.
 
+I specified the YoY guardrails: the value shows only when a single year is selected, and stays blank for the first year in the data.
+
 ## Total Calls
 
 ```dax
