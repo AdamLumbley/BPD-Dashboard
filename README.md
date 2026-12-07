@@ -1,6 +1,6 @@
 # BPD Dashboard
 
-A two-page Power BI report exploring police calls for service from City of Boise open data, January 1, 2017 to November 10, 2026.
+A three-page Power BI report exploring police calls for service from City of Boise open data, January 1, 2017 to November 10, 2026.
 
 ## Overview
 
@@ -10,16 +10,24 @@ A two-page Power BI report exploring police calls for service from City of Boise
 
 ![Boise Officer Traffic Calls](Boise%20Officer%20Traffic%20Calls.png)
 
+## Neighborhoods
+
+![Boise Calls Neighborhoods](Boise%20Calls%20Neighborhoods.png)
+
 ## Key Findings
 
 - Officer-initiated calls passed public calls in 2025.
 - Officer-initiated traffic calls roughly doubled from 2022 to 2025 (about 18K to 40K), making up most of the officer-initiated increase.
 - 2022 was a low point. From 2017 to 2021, these calls ran about 26K to 32K per year.
+- West Boise (183K), Downtown Boise (176K), and Southeast Boise (158K) had the most calls.
+- Community Assistance (341K) and Traffic (329K) were the largest incident categories.
 
 ## Limitations
 
 - The data shows what changed, not why.
 - 2026 is a partial year.
+- Blank bars are calls with no value recorded.
+- Neighborhood counts are not adjusted for population.
 - About 97% of calls belong to the Boise Police Department; the rest belong to other agencies.
 
 ## How It Was Built
@@ -28,4 +36,4 @@ A two-page Power BI report exploring police calls for service from City of Boise
 - Power Query (ETL): dropped mostly-null duration columns and unneeded ID columns, set data types, and converted UTC to Mountain time
 - Model: one calls table related to a custom date table
 - DAX: a call count measure and a dynamic title banner
-- Tool: Power BI Desktop
+- Tools: Power BI Desktop, DAX Studio, Claude
