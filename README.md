@@ -16,6 +16,8 @@ A three-page Power BI report exploring police calls for service from City of Boi
 
 In the Power BI file, click a neighborhood to cross-filter the incident categories.
 
+I tried a stacked bar chart first, but there were too many incident categories to read, so I used two cross-filtering bar charts instead.
+
 ![Boise Calls Neighborhoods](Boise%20Calls%20Neighborhoods.png)
 
 ## Key Findings
