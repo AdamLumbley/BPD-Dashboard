@@ -2,6 +2,8 @@
 
 A three-page Power BI report exploring police calls for service from City of Boise open data, January 1, 2017 to November 10, 2026.
 
+[Download the Power BI file](BPD%20Dashboard.pbix)
+
 ## Overview
 
 ![Boise Calls Overview](Boise%20Calls%20Overview.png)
@@ -11,6 +13,8 @@ A three-page Power BI report exploring police calls for service from City of Boi
 ![Boise Officer Traffic Calls](Boise%20Officer%20Traffic%20Calls.png)
 
 ## Neighborhoods
+
+In the Power BI file, click a neighborhood to cross-filter the incident categories.
 
 ![Boise Calls Neighborhoods](Boise%20Calls%20Neighborhoods.png)
 
