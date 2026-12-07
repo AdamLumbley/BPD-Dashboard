@@ -39,7 +39,8 @@ I tried a stacked bar chart first, but there were too many incident categories t
 ## How It Was Built
 
 - Source: CSV download from City of Boise open data
+- Grain: each row in the calls table is one call for service
 - Power Query (ETL): dropped mostly-null duration columns and unneeded ID columns, set data types, and converted UTC to Mountain time
 - Model: one calls table related to a custom date table
-- DAX: a call count measure and a dynamic title banner
+- DAX: see [DAX measures](dax-measures.md) for the code and who wrote what
 - Tools: Power BI Desktop, DAX Studio, Claude
